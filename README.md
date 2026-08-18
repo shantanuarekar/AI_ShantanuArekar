@@ -1,5 +1,5 @@
 # AI_AnimationEngine_Research**
-by**shantanu arekar**
+by **Shantanu Arekar**
 ## Workflow Architecture
 The system implements a streamlined pipeline that transforms user queries into educational videos through five distinct phases:
 
